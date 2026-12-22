@@ -498,6 +498,15 @@
         margin: 0;
     }
 
+    .note p + p {
+        margin-top: 12px;
+        color: var(--muted);
+    }
+
+    section.absence {
+        margin-top: 28px;
+    }
+
     /* -----------------------------
        CONTACT
     ----------------------------- */
@@ -717,6 +726,23 @@
 
     <main>
 
+        <!-- ABSENCE NOTICE: remove after 8 February 2027 -->
+
+        <section class="absence" aria-label="Ενημέρωση για τις αποστολές">
+            <div class="note">
+                <p>
+                    <strong>Επιστρέφω στην Ελλάδα στις 8 Φεβρουαρίου και οι αποστολές
+                    ξεκινούν αμέσως μετά.</strong>
+                    Μέχρι τότε δέχομαι κρατήσεις στο Metabook χωρίς πληρωμή: η παραγγελία
+                    σας μένει κρατημένη και θα σας γράψω εγώ για την ημέρα αποστολής.
+                </p>
+                <p lang="en">
+                    I am abroad until 8 February 2027. You can reserve books on Metabook
+                    now without paying, and shipping starts after I return.
+                </p>
+            </div>
+        </section>
+
         <!-- CATEGORIES -->
 
         <section>
@@ -859,7 +885,7 @@
         <!-- INTERNATIONAL -->
 
         <section>
-            <div class="international">
+            <div class="international" lang="en">
 
                 <div class="section-heading">
                     <h2>International Shipping</h2>
@@ -966,6 +992,7 @@
                         type="text"
                         name="name"
                         placeholder="Το όνομά σας"
+                        aria-label="Το όνομά σας"
                         required
                     >
 
@@ -973,6 +1000,7 @@
                         type="email"
                         name="email"
                         placeholder="Το email σας"
+                        aria-label="Το email σας"
                         required
                     >
 
@@ -980,6 +1008,7 @@
                         name="message"
                         rows="7"
                         placeholder="Το μήνυμά σας..."
+                        aria-label="Το μήνυμά σας"
                         required
                     ></textarea>
 
